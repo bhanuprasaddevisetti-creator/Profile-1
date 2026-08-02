@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+     <style>
+        /* Target common tags */
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        section {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+         /* Styling the Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #007BFF;
+            color: white;
+        }
+
+      
+
+        /* Styling form and list elements */
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        code {
+            background: #f1f1f1;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+        </style>
+    
+</head>
+<body>
+    <header>
+        
+        <h1 style="text-align: center; " style="color: rgb(5, 5, 5); display: inline-block; padding: 0.2em 0.4em;">DEVISETTI BHANU PRASAD</h1>
+        <nav style="text-align: center; margin-top: 10px;">
+            <a href="#Educational Qualifications" style="color: #9757ff; margin-right: 15px;">Educational Qualifications</a>
+            <a href="#Skills" style="color: #7057ff; margin-right: 15px;">Skills</a>
+            <a href="#Projects" style="color: #6d57ff; margin-right: 15px;">Projects</a>
+            <a href="#Contact Information" style="color: #7357ff;">Contact Information</a>
+        </nav>
+        <img src="C:\Users\HOME\OneDrive\Pictures\download.jpeg" alt="Profile Photo" style="width: 1.5in; height: 1.5in; object-fit: cover; display: block; margin: 0 auto; position: absolute; right: 200px; top: 40px; background-color: rgb(156, 130, 130);"></img>
+    </header>
+    <main>
+        <section>
+            
+            <p style="line-height: 1.5; text-align: center;">Name: DEVISETTI BHANU PRASAD
+                <br>ID No:2500031828
+                <br>Branch: CSE
+            </p>
+        </section>
+        <section id="Educational Qualifications">
+                <h1>Educational Qualifications:</h1>
+                <table border="1" align="center">
+                    <tr>
+                        <th>Sl.No</th>
+                        <th>Qualified</th>
+                        <th>Board</th>
+                        <th>Percentage</th>
+                        <th>Year Of Passed Out</th>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>SSC</td>
+                        <td>Board of Secondary Education, Telangana (BSET)</td>
+                        <td>9.2</td>
+                        <td>2023</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>INTER</td>
+                        <td>Telangana State Board of Intermediate Education (TSBIE)</td>
+                        <td>927</td>
+                        <td>2025</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>B.tech</td>
+                        <td>KL UNIVERSITY</td>
+                        <td>8.6</td>
+                        <td>Persuing</td>
+                    </tr>
+                </table>
+            </p>
+
+        </section>
+        <section id="Skills">
+            <h2>Skills</h2>
+            <table border="1" align="center">
+                <tr>
+                    <th>Sl.No</th>
+                    <th>Programming Languages</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>C Programming</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Java Programming</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Python Programming</td>
+                </tr>
+            </table>
+        </section>
+        <section id="Projects">
+            <h2>Projects</h2>
+            <table border="1" align="center">
+                <tr>
+                    <th>Sl.No</th>
+                    <th>Project Name</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>TRS-Tourisim And Route Management System</td>
+                    <td>Smart Tourism Platform that helps travelers discover, plan, and navigate the best routes to tourist destinations efficiently and conveniently.</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>EMI LOAN CALCULATOR AND PAYMENT SYSTEM</td>
+                    <td>A Financial Tool that calculates the monthly installment (EMI), total interest, and total repayment amount based on the loan amount, interest rate, and loan tenure.</td>
+                </tr>
+            </table>
+        </section>
+    <section id="Contact Information">
+        <h2>Contact Information</h2>
+        <form action="#" method="GET" onsubmit="event.preventDefault(); alert('Form submitted from Button 1!');">
+            <lable for="Name">Enter Your Name:</lable> 
+            <input type="text" id="Name" name="Name" placeholder="Enter Your Name">
+            <lable for="Email">Enter Your Email:</lable>
+            <input type="email" id="Email" name="Email" placeholder="Enter Your Email">
+            <lable for="Phone">Enter Your Phone Number:</lable>
+            <input type="tel" id="Phone" name="Phone" placeholder="Enter Your Phone Number">
+        </form>
+    </section>
+    <section>
+        <button onclick="alert('YOUR DETAILS SUBMITTED SUCCESSFULLY')" type="submit" style="background-color: #28a745; color: white; border: none; padding: 12px 20px; font-size: 16px; border-radius: 4px; cursor: pointer; width: 100%;">
+                    Submit Your Details
+                </button>
+    </section>
+    </main> 
+</body>
+</html>
